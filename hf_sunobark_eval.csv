@@ -1,0 +1,6 @@
+file,emotion,WER (%),CER (%),duration (s),RMS,Peak,Mean F0 (Hz),F0 Range (Hz)
+gen_sample_angry2.mp3,angry,9.09,4.17,2.56,0.112,0.9439,309.28,289.45
+gen_sample_happy.mp3,happy,5.56,3.75,10.01,0.0788,0.9104,373.08,378.62
+gen_sample_neutral.mp3,neutral,27.27,9.63,12.45,0.0516,0.9621,285.09,403.9
+gen_sample_sad.mp3,sad,27.27,18.0,3.83,0.1132,0.9511,213.09,374.97
+gen_sample_surprise2.mp3,surprise,28.57,5.71,5.12,0.1163,0.924,243.51,302.1
